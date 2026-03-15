@@ -1,0 +1,27 @@
+# Security
+.env
+credentials/
+*.json
+!app.json  # Un-ignore non-secret json, but block keys
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual Environment (Don't commit the library code)
+.venv/
+venv/
+env/
+
+# IDE settings (Optional, keeps repo clean)
+.vscode/
+.idea/
+.DS_Store
+
+# PNG files
+*.png
+
+# Others
+__init__.py
+3nf_schema.txt
+architecture.txt
